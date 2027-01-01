@@ -1,5 +1,5 @@
 module github.com/raspi/tulkki
 
-go 1.14
+go 1.25.0
 
-require golang.org/x/text v0.3.8
+require golang.org/x/text v0.39.0
